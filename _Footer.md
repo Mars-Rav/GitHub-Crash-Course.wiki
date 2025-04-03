@@ -1,2 +1,2 @@
-[About](About)  
-Go back to [Home Page](Home)
+- [About](About)
+- Go back to [Home Page](Home)
